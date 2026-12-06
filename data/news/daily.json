@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "source": "Wikipedia: Portál:Aktuality + Portal:Current events (CC BY-SA 4.0)",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
   "translator": "MyMemory (Google nedostupný)",
   "stories": [
     {
@@ -21,7 +21,43 @@
       "es": "La abrumadora mayoría de los europeos está a favor de mantener o aumentar la ayuda humanitaria de la UE. El 86 % de los ciudadanos europeos está a favor de mantener o aumentar la financiación de la ayuda humanitaria de la UE, según una nueva encuesta del Eurobarómetro publicada hoy.",
       "cz": "Převážná většina Evropanů upřednostňuje zachování nebo zvýšení humanitární pomoci EU. Podle nového průzkumu Eurobarometru, který byl dnes zveřejněn, 86 % evropských občanů upřednostňuje zachování nebo navýšení finančních prostředků EU na humanitární pomoc.",
       "origin": "eu"
+    },
+    {
+      "en": "Turkish Cypriots in Northern Cyprus vote in early parliamentary elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo Jet on 30 August.",
+      "es": "Los turcochipriotas del norte de Chipre votan en unas elecciones legislativas anticipadas para elegir a los 50 diputados de su asamblea regional, convocadas debido a la inestabilidad del Gobierno de coalición tras el hundimiento del Filo Jet el 30 de agosto.",
+      "cz": "Kypřané tureckého původu v severní části Kypru volí v předčasných parlamentních volbách 50 poslanců do svého regionálního shromáždění. Volby byly vyhlášeny kvůli nestabilitě koaliční vlády po potopení lodi Filo Jet dne 30. srpna.",
+      "origin": "world"
+    },
+    {
+      "en": "Nauru introduces compulsory HIV screening for travellers from Fiji following Fiji's declaration of a public health emergency over rising HIV infections. Travellers must provide test results no older than three months or undergo testing within 48 hours of arrival.",
+      "es": "Nauru introduce la detección obligatoria del VIH para los viajeros procedentes de Fiyi tras la declaración de emergencia de salud pública en Fiyi debido al aumento de las infecciones por VIH. Los viajeros deben presentar resultados de pruebas con una antigüedad máxima de tres meses o someterse a pruebas en un plazo de 48 horas tras su llegada.",
+      "cz": "Nauru zavádí povinné testování na HIV pro cestovatele z Fidži poté, co Fidži vyhlásily stav ohrožení veřejného zdraví v souvislosti s rostoucím počtem infekcí HIV. Cestující musí předložit výsledky testu ne starší než tři měsíce nebo se podrobit testu do 48 hodin po příjezdu.",
+      "origin": "world"
+    },
+    {
+      "en": "Gambians vote to elect a president amid high unemployment and a cost-of-living crisis. Incumbent president and National People's Party leader Adama Barrow faces challenges from both United Democratic Party leader Ousainou Darboe and UNITE leader Talib Ahmed Bensouda.",
+      "es": "Los gambianos votan para elegir presidente en medio de una elevada tasa de desempleo y una crisis del coste de la vida. El presidente en funciones y líder del Partido Popular Nacional, Adama Barrow, se enfrenta a los desafíos tanto del líder del Partido Democrático Unido, Ousainou Darboe, como del líder de UNITE, Talib Ahmed Bensouda.",
+      "cz": "Gambijci volí prezidenta v době vysoké nezaměstnanosti a krize životních nákladů. Úřadující prezident a předseda Národní lidové strany Adama Barrow čelí výzvám ze strany předsedy Sjednocené demokratické strany Ousainoua Darboeho i předsedy strany UNITE Taliba Ahmeda Bensoudy.",
+      "origin": "world"
+    },
+    {
+      "en": "Did you know that one of the greatest threats to whales today is being entangled in fishing gear?",
+      "es": "¿Sabías que una de las mayores amenazas para las ballenas en la actualidad es quedar atrapadas en artes de pesca?",
+      "cz": "Věděli jste, že jednou z největších hrozeb pro velryby je dnes zapletení do rybářského vybavení?",
+      "origin": "dyk"
+    },
+    {
+      "en": "Did you know that the Ryukyuan government directed its citizens on how to remove preacher Bernard Jean Bettelheim from their homes?",
+      "es": "¿Sabías que el Gobierno de Ryūkyū dio instrucciones a sus ciudadanos sobre cómo echar de sus casas al predicador Bernard Jean Bettelheim?",
+      "cz": "Věděli jste, že rjúkjúská vláda dávala svým občanům pokyny, jak se zbavit kazatele Bernarda Jeana Bettelheima?",
+      "origin": "dyk"
     }
   ],
-  "article": null
+  "article": {
+    "topic": "2026 Gambian presidential election",
+    "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election",
+    "en": "Presidential elections were held in the Gambia on 5 December 2026. Incumbent president Adama Barrow ran for a third term.\nCampaigning primarily centered around addressing high unemployment, poor power infrastructure, and high cost-of-living that were prevalent in the Gambia throughout Barrow's second term. The main challengers to Barrow were UDP leader Ousainou Darboe and UNITE candidate Talib Ahmed Bensouda. Other independent candidates included Almameh Gibba, who campaigned for the return of former president Yahya Jammeh and the removal of ECOWAS forces within six months, along with former vice president Isatou Touray, the first woman in the Gambia who was included on the presidential ballot.",
+    "es": "El 5 de diciembre de 2026 se celebraron elecciones presidenciales en Gambia. El presidente en funciones, Adama Barrow, se presentó a un tercer mandato.\nLa campaña se centró principalmente en abordar la elevada tasa de desempleo, la deficiente infraestructura eléctrica y el alto coste de la vida que prevalecieron en Gambia durante el segundo mandato de Barrow. Los principales rivales de Barrow fueron el líder del UDP, Ousainou Darboe, y el candidato de UNITE, Talib Ahmed Bensouda. Entre los demás candidatos independientes figuraban Almameh Gibba, que hizo campaña a favor del regreso del expresidente Yahya Jammeh y de la retirada de las fuerzas de la CEDEAO en un plazo de seis meses, junto con la exvicepresidenta Isatou Touray, la primera mujer en Gambia que figuró en una papeleta presidencial.",
+    "cz": "Dne 5. prosince 2026 se v Gambii konaly prezidentské volby. Úřadující prezident Adama Barrow kandidoval na třetí funkční období.\nKampaň se zaměřovala především na řešení vysoké nezaměstnanosti, nedostatečné energetické infrastruktury a vysokých životních nákladů, které v Gambii převládaly po celé druhé funkční období prezidenta Barrowa. Hlavními soupeři Barrowa byli předseda UDP Ousainou Darboe a kandidát UNITE Talib Ahmed Bensouda. Mezi další nezávislé kandidáty patřili Almameh Gibba, který vedl kampaň za návrat bývalého prezidenta Yahyi Jammeha a stažení sil ECOWAS do šesti měsíců, a bývalá viceprezidentka Isatou Tourayová, první žena v Gambii, která byla zařazena na prezidentskou kandidátní listinu."
+  }
 }
