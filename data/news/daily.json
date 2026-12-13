@@ -1,11 +1,16 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "source": "Wikipedia: Portál:Aktuality + Portal:Current events (CC BY-SA 4.0)",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
   "translator": "MyMemory (Google nedostupný)",
   "stories": [
     {
-      "es": "Un fuerte viento ha interrumpido el suministro eléctrico a miles de hogares en Bohemia del Sur y Central. Los bomberos de ambas regiones intervinieron para retirar árboles caídos; los de Bohemia del Sur registraron 50 salidas.",
+      "es": "Una serie de explosiones en una fábrica de explosivos en la localidad serbia de Barič causó la muerte de varias personas e hirió a unas 700 más. Las explosiones causaron daños en la mayor parte de la ciudad y sus habitantes fueron evacuados.",
+      "cz": "Série explozí v továrně na výbušniny v srbském městě Barič zabila několik lidí a zranila přibližně 700 dalších. Výbuchy poškodily většinu města a jeho obyvatelé byli evakuováni.",
+      "origin": "cz"
+    },
+    {
+      "es": "Un fuerte viento ha interrumpido el suministro eléctrico a miles de hogares en Bohemia del Sur y Central. Los bomberos de ambas regiones intervinieron en casos de árboles caídos, y los de Bohemia del Sur registraron 50 salidas.",
       "cz": "Silný vítr přerušil dodávky elektřiny tisícům domácností v jižních a středních Čechách. Hasiči v obou krajích zasahovali u popadaných stromů, jihočeští evidovali 50 výjezdů.",
       "origin": "cz"
     },
@@ -38,35 +43,29 @@
       "origin": "eu"
     },
     {
-      "en": "Australian hardware chain Bunnings announces 70,000 customers' records have been hacked.",
-      "es": "La cadena australiana de ferreterías Bunnings anuncia que se han hackeado los datos de 70 000 clientes.",
-      "cz": "Australský řetězec obchodů s nářadím Bunnings oznámil, že došlo k hacknutí záznamů 70 000 zákazníků.",
+      "en": "King Philippe accepts the resignation of Belgian prime minister Bart De Wever following budget negotiations failure. De Wever assumes a caretaker position until a new prime minister is appointed.",
+      "es": "El rey Felipe acepta la dimisión del primer ministro belga, Bart De Wever, tras el fracaso de las negociaciones presupuestarias. De Wever asume el cargo de forma interina hasta que se nombre a un nuevo primer ministro.",
+      "cz": "Král Filip přijal rezignaci belgického premiéra Barta De Wevera po neúspěšných rozpočtových jednáních. De Wever převezme funkci úřednického premiéra, dokud nebude jmenován nový předseda vlády.",
       "origin": "world"
     },
     {
-      "en": "Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly.",
-      "es": "La Asamblea Consultiva Popular elige vicepresidente al ministro de Agricultura de Indonesia, Andi Amran Sulaiman.",
-      "cz": "Indonéský ministr zemědělství Andi Amran Sulaiman je Lidovou poradní radou zvolen viceprezidentem.",
+      "en": "Moldova's unrecognized separatist region of Transnistria holds presidential elections that are managed by Sheriff. The only two approved candidates are deputy prime minister Vitali Neagu and parliament member Vadim Kravchuk.",
+      "es": "La región separatista no reconocida de Moldavia, Transnistria, celebra elecciones presidenciales gestionadas por Sheriff. Los únicos dos candidatos aprobados son el viceprimer ministro Vitali Neagu y el diputado Vadim Kravchuk.",
+      "cz": "V moldavském neuznaném separatistickém regionu Podněstří se konají prezidentské volby, které řídí společnost Sheriff. Jedinými dvěma schválenými kandidáty jsou vicepremiér Vitalij Neagu a poslanec Vadim Kravčuk.",
       "origin": "world"
     },
     {
-      "en": "Did you know that anti-poverty activist Luc-André Godbout refused the Order of Canada because he believed accepting it would compromise his solidarity with the poor?",
-      "es": "¿Sabías que el activista contra la pobreza Luc-André Godbout rechazó la Orden de Canadá porque creía que aceptarla comprometería su solidaridad con los pobres?",
-      "cz": "Věděli jste, že aktivista bojující proti chudobě Luc-André Godbout odmítl Řád Kanady, protože se domníval, že by jeho přijetí ohrozilo jeho solidaritu s chudými?",
+      "en": "Did you know that Chen Le-han helped to crack down on her country's largest amphetamine lab?",
+      "es": "¿Sabías que Chen Le-han ayudó a desmantelar el mayor laboratorio de anfetaminas de su país?",
+      "cz": "Věděli jste, že Čchen Le-chan pomohla odhalit největší amfetaminovou laboratoř v zemi?",
       "origin": "dyk"
     },
     {
-      "en": "Did you know that as Polynesians migrated to new islands across the Pacific, they caused 2,000 bird species to become extinct?",
-      "es": "¿Sabías que, cuando los polinesios emigraron a nuevas islas del Pacífico, provocaron la extinción de 2000 especies de aves?",
-      "cz": "Věděli jste, že když Polynésané migrovali na nové ostrovy v Tichomoří, způsobili vyhynutí 2 000 druhů ptáků?",
+      "en": "Did you know that The Guardian described Taylor Swift's \"Cleveland!\" as a \"cut-and-shut of two of her worst songs ever\"?",
+      "es": "¿Sabías que The Guardian describió «Cleveland!» de Taylor Swift como «una mezcla de dos de sus peores canciones de la historia»?",
+      "cz": "Věděli jste, že The Guardian popsal píseň Taylor Swift „Cleveland!“ jako „spojení dvou jejích nejhorších písní vůbec“?",
       "origin": "dyk"
     }
   ],
-  "article": {
-    "topic": "2026 Australian cyberattacks",
-    "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks",
-    "en": "The 2026 Australian cyberattacks are an ongoing series of cyberattacks and data breaches targeting Australian companies, healthcare providers, and government agencies in late 2026. Between late November and mid-December 2026, more than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.\nOn 10 December, regulators and the Australian Signals Directorate (ASD) briefed finance firms. Anthony Albanese saw no sign yet of foreign state backing at Woolworths, while Tony Burke warned of ongoing attacks.\nThe first cyberattack was on 16 November 2026, as its victim being Coles Supermarkets. Although this was not major, these majority of cyberattacks started to get more serious and bad.",
-    "es": "Los ciberataques australianos de 2026 son una serie continua de ciberataques y filtraciones de datos dirigidos contra empresas australianas, proveedores de servicios sanitarios y organismos gubernamentales a finales de 2026. Entre finales de noviembre y mediados de diciembre de 2026, más de 20 organizaciones denunciaron accesos no autorizados a datos o interrupciones del servicio, lo que afectó a millones de residentes.\nEl 10 de diciembre, los reguladores y la Dirección Australiana de Señales (ASD) informaron a las empresas financieras. Anthony Albanese no vio todavía ningún indicio de apoyo de un Estado extranjero en Woolworths, mientras que Tony Burke advirtió de que los ataques continuaban.\nEl primer ciberataque tuvo lugar el 16 de noviembre de 2026 y su víctima fue Coles Supermarkets. Aunque no fue grave, la mayoría de estos ciberataques empezaron a ser más serios y perjudiciales.",
-    "cz": "Australské kybernetické útoky v roce 2026 představují probíhající sérii kybernetických útoků a úniků dat zaměřených na australské společnosti, poskytovatele zdravotní péče a vládní agentury na konci roku 2026. Mezi koncem listopadu a polovinou prosince 2026 nahlásilo více než 20 organizací neoprávněný přístup k údajům nebo výpadky služeb, které postihly miliony obyvatel.\nDne 10. prosince regulační orgány a Australské ředitelství pro signály (ASD) informovaly finanční společnosti. Anthony Albanese zatím neviděl žádné známky podpory zahraničního státu v případě společnosti Woolworths, zatímco Tony Burke varoval před pokračujícími útoky.\nK prvnímu kybernetickému útoku došlo 16. listopadu 2026 a jeho obětí se stal řetězec supermarketů Coles. Ačkoli tento útok nebyl nijak závažný, většina následných kybernetických útoků začala být vážnější a nebezpečnější."
-  }
+  "article": null
 }
