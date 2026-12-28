@@ -1,9 +1,15 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "source": "Wikipedia: Portál:Aktuality + Portal:Current events (CC BY-SA 4.0)",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
   "translator": "MyMemory (Google nedostupný)",
   "stories": [
+    {
+      "en": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation.",
+      "es": "La Comisión desembolsa más de 33 000 millones de euros en pagos finales a Italia, Rumanía y Eslovaquia, cerrando así un capítulo histórico en la recuperación y transformación de Europa.",
+      "cz": "Komise vyplatila Itálii, Rumunsku a Slovensku konečné platby ve výši více než 33 miliard eur, čímž uzavřela přelomovou kapitolu oživení a transformace Evropy.",
+      "origin": "eu"
+    },
     {
       "en": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*.",
       "es": "La Comisión desembolsa más de 38 000 millones de euros a Bulgaria, Croacia, Grecia, Hungría, los Países Bajos y Polonia en el marco de NextGenerationEU*.",
@@ -17,47 +23,53 @@
       "origin": "eu"
     },
     {
-      "en": "Factsheet: Europe chooses science - 2026 in review. Factsheet: Europe chooses science - 2026 in review Factsheet: Europe chooses science - 2026 in review",
-      "es": "Ficha informativa: Europa elige la ciencia - Resumen de 2026. Ficha informativa: Europa elige la ciencia - Resumen de 2026 Ficha informativa: Europa elige la ciencia - Resumen de 2026",
-      "cz": "Informační přehled: Evropa volí vědu – shrnutí roku 2026. Informační přehled: Evropa volí vědu – shrnutí roku 2026 Informační přehled: Evropa volí vědu – shrnutí roku 2026",
-      "origin": "eu"
-    },
-    {
-      "en": "Serbians vote to elect a president more than two weeks after the Barič explosions. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
-      "es": "Los serbios votan para elegir presidente más de dos semanas después de las explosiones de Barič. Hay tres candidatos en la papeleta: el candidato de la Lista Estudiantil, Radomir Saičić, se enfrenta tanto al líder socialista, Ivica Dačić, como al líder de Fuerza de Serbia, Bogoljub Karić.",
-      "cz": "Srbsko volí prezidenta více než dva týdny po výbuších v Bariči. Na hlasovacím lístku jsou tři kandidáti, přičemž kandidát Studentské listiny Radomir Saičić stojí proti lídrovi socialistů Ivici Dačićovi i lídrovi strany Síla Srbska Bogoljubu Karićovi.",
+      "en": "West Bengal Police arrest three men with two pistols and 15 rounds of ammunition in Bongaon, India, after uncovering an alleged plot by a Benapole-based Bangladesh Nationalist Party leader to pay for the assassination of Hasina ahead of her planned return through the Petrapole–Benapole Border Crossing.",
+      "es": "La policía de Bengala Occidental detiene a tres hombres con dos pistolas y 15 cartuchos de munición en Bongaon, India, tras descubrir un supuesto complot de un líder del Partido Nacionalista de Bangladés con sede en Benapole para pagar el asesinato de Hasina antes de su regreso previsto a través del paso fronterizo de Petrapole-Benapole.",
+      "cz": "Policie Západního Bengálska zatkla v indickém městě Bongaon tři muže se dvěma pistolemi a 15 náboji poté, co odhalila údajný plán vůdce Bangladéšské národní strany se sídlem v Benapole zaplatit za atentát na Hasinovou před jejím plánovaným návratem přes hraniční přechod Petrapole–Benapole.",
       "origin": "world"
     },
     {
-      "en": "After a meeting with the King of Malaysia, Ibrahim Iskandar of Johor, Barisan Nasional (BN) leader Ahmad Zahid Hamidi announces that BN will comply with the King's order to reverse the resignations of BN ministers from the Cabinet of Malaysia. Additionally, Zahid claims the King announced that the next Malaysian general election should be held no later than June 2027.",
-      "es": "Tras una reunión con el rey de Malasia, Ibrahim Iskandar de Johor, el líder del Barisan Nasional (BN), Ahmad Zahid Hamidi, anuncia que el BN cumplirá la orden del rey de anular las dimisiones de los ministros del BN del gabinete de Malasia. Además, Zahid afirma que el rey anunció que las próximas elecciones generales de Malasia deberían celebrarse, a más tardar, en junio de 2027.",
-      "cz": "Po setkání s malajským králem Ibrahímem Iskandarem z Johoru oznámil předseda Barisan Nasional (BN) Ahmad Zahid Hamidi, že BN vyhoví královu příkazu a zruší rezignace ministrů BN z malajské vlády. Zahid dále tvrdí, že král oznámil, že příští malajsijské všeobecné volby by se měly konat nejpozději v červnu 2027.",
+      "en": "Japan executes Satoshi Uematsu, convicted of murdering 19 residents of an assisted living facility in Sagamihara, Kanagawa Prefecture, in 2016, and Shozo Nishiyama, convicted of murdering a woman during a robbery in 1992.",
+      "es": "Japón ejecuta a Satoshi Uematsu, condenado por asesinar a 19 residentes de una residencia asistida en Sagamihara, prefectura de Kanagawa, en 2016, y a Shozo Nishiyama, condenado por asesinar a una mujer durante un robo en 1992.",
+      "cz": "Japonsko popravilo Satošiho Uemacua, odsouzeného za vraždu 19 obyvatel domova s pečovatelskou službou v Sagamihara v prefektuře Kanagawa v roce 2016, a Šóza Nišijamu, odsouzeného za vraždu ženy při loupeži v roce 1992.",
       "origin": "world"
     },
     {
-      "en": "Pakistani security personnel closes an Al Jazeera office in Islamabad following the government's order two days prior to ban its operations in the country amid a dispute over its coverage of an attack by militants on a mining project in Balochistan.",
-      "es": "El personal de seguridad paquistaní cierra una oficina de Al Yazira en Islamabad tras la orden del Gobierno, emitida dos días antes, de prohibir sus actividades en el país en medio de una disputa por su cobertura de un ataque de militantes contra un proyecto minero en Baluchistán.",
-      "cz": "Pákistánské bezpečnostní složky uzavřely kancelář televize Al-Džazíra v Islámábádu na základě vládního nařízení vydaného o dva dny dříve, kterým byl zakázán provoz televize v zemi kvůli sporu o její zpravodajství o útoku militantů na těžební projekt v Balučistánu.",
+      "en": "A mass shooting occurs at a Gurdwara in San Joaquin County, California, United States. Six people are injured and hospitalized, and a suspect is arrested.",
+      "es": "Se produce un tiroteo masivo en un gurdwara del condado de San Joaquín, California, Estados Unidos. Seis personas resultan heridas y son hospitalizadas, y se detiene a un sospechoso.",
+      "cz": "V gurudváře v okrese San Joaquin v Kalifornii ve Spojených státech došlo k masové střelbě. Šest lidí je zraněno a hospitalizováno a podezřelý je zatčen.",
       "origin": "world"
     },
     {
-      "en": "Did you know that the greater bamboo lemur can consume up to 48 times the lethal dose of cyanide in mammals of comparable sizes?",
-      "es": "¿Sabías que el lémur bambú grande puede consumir hasta 48 veces la dosis letal de cianuro en mamíferos de tamaño similar?",
-      "cz": "Věděli jste, že velký lemur bambusový dokáže zkonzumovat až 48krát vyšší smrtelnou dávku kyanidu než savci srovnatelné velikosti?",
+      "en": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following US criticism.",
+      "es": "El Gobierno de Maldivas revoca las restricciones a las celebraciones de Navidad y Año Nuevo en los complejos turísticos tras las críticas de Estados Unidos.",
+      "cz": "Maledivská vláda po kritice ze strany USA ruší omezení oslav Vánoc a Nového roku v turistických letoviscích.",
+      "origin": "world"
+    },
+    {
+      "en": "The 5th Lancang–Mekong Cooperation Leaders' Meeting is taking place in Guilin, China.",
+      "es": "La V Reunión de Líderes de la Cooperación Lancang-Mekong se está celebrando en Guilin, China.",
+      "cz": "V čínském Kuej-linu probíhá 5. setkání lídrů spolupráce v oblasti řeky Lancang-Mekong.",
+      "origin": "world"
+    },
+    {
+      "en": "Did you know that Zhang Yadi worked to promote dialogue between Han Chinese and Tibetans before she was detained in China?",
+      "es": "¿Sabías que Zhang Yadi trabajó para promover el diálogo entre los chinos han y los tibetanos antes de ser detenida en China?",
+      "cz": "Věděli jste, že Čang Jati pracovala na podpoře dialogu mezi etnikem Chan a Tibeťany, než byla v Číně zadržena?",
       "origin": "dyk"
     },
     {
-      "en": "Did you know that Momosuzu Nene once built a custom-made keyboard live?",
-      "es": "¿Sabías que Momosuzu Nene una vez construyó un teclado personalizado en directo?",
-      "cz": "Věděli jste, že Momosuzu Nene jednou sestavila naživo klávesnici na míru?",
+      "en": "Did you know that a U.S. senator called a comedy sketch a \"jarring\" watch?",
+      "es": "¿Sabías que un senador estadounidense calificó un «sketch» cómico de «desagradable»?",
+      "cz": "Věděli jste, že jeden americký senátor označil komediální skeč za „nepříjemné“ sledování?",
       "origin": "dyk"
     }
   ],
   "article": {
-    "topic": "2026 Serbian presidential election",
-    "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
-    "en": "A presidential election is being held in Serbia on 27 December 2026 to elect the President of Serbia. The election is being held early because Aleksandar Vučić resigned on 27 September 2026, before the end of his second term. He resigned to lead the list of the Serbian Progressive Party as its candidate for Prime Minister in the snap parliamentary election of 25 October. Having served two terms, Vučić could not run again. Ana Brnabić, then president of the National Assembly, became acting president after his resignation. Aleksandar Čupić has been acting president since the new National Assembly elected him its president on 19 November. He called the election on 26 November.",
-    "es": "El 27 de diciembre de 2026 se celebrarán elecciones presidenciales en Serbia para elegir al presidente del país. Las elecciones se celebran de forma anticipada porque Aleksandar Vučić dimitió el 27 de septiembre de 2026, antes de que finalizara su segundo mandato. Renunció para encabezar la lista del Partido Progresista Serbio como su candidato a primer ministro en las elecciones legislativas anticipadas del 25 de octubre. Tras haber cumplido dos mandatos, Vučić no podía volver a presentarse. Ana Brnabić, entonces presidenta de la Asamblea Nacional, asumió la presidencia en funciones tras su dimisión. Aleksandar Čupić ha sido presidente en funciones desde que la nueva Asamblea Nacional lo eligió como su presidente el 19 de noviembre. Convocó las elecciones el 26 de noviembre.",
-    "cz": "Dne 27. prosince 2026 se v Srbsku konají prezidentské volby, v nichž bude zvolen prezident Srbska. Volby se konají předčasně, protože Aleksandar Vučić odstoupil 27. září 2026, tedy před koncem svého druhého funkčního období. Odstoupil, aby vedl kandidátku Srbské pokrokové strany jako její kandidát na premiéra v předčasných parlamentních volbách konaných 25. října. Vzhledem k tomu, že Vučić již odsloužil dvě funkční období, nemohl znovu kandidovat. Po jeho rezignaci se úřadující prezidentkou stala Ana Brnabićová, tehdejší předsedkyně Národního shromáždění. Aleksandar Čupić je úřadujícím prezidentem od chvíle, kdy jej nové Národní shromáždění zvolilo svým předsedou dne 19. listopadu. Dne 26. listopadu vyhlásil volby."
+    "topic": "Trial of Sheikh Hasina",
+    "url": "https://en.wikipedia.org/wiki/Trial_of_Sheikh_Hasina",
+    "en": "The Chief Prosecutor vs. Sheikh Hasina & Others was a case before the International Crimes Tribunal-I, Bangladesh, charging former Prime Minister Sheikh Hasina, former Home Minister Asaduzzaman Khan Kamal, and former Inspector General of Bangladesh Police Chowdhury Abdullah Al-Mamun with crimes against humanity related to the government's violent suppression of protests in July and August 2024. Hasina and Kamal, who were tried in absentia, were convicted on 17 November 2025 and sentenced to death. Mamun, who had been in police custody since September 2024, was also found guilty but received a five-year prison term after cooperating with investigators and serving as a state witness.",
+    "es": "El caso del Fiscal General contra Sheikh Hasina y otros se presentó ante el Tribunal de Crímenes Internacionales-I de Bangladés, en el que se acusaba a la ex primera ministra Sheikh Hasina, al ex ministro del Interior Asaduzzaman Khan Kamal y al ex inspector general de la Policía de Bangladés Chowdhury Abdullah Al-Mamun de crímenes de lesa humanidad relacionados con la violenta represión de las protestas por parte del Gobierno en julio y agosto de 2024. Hasina y Kamal, que fueron juzgados en ausencia, fueron condenados el 17 de noviembre de 2025 a la pena de muerte. Mamun, que llevaba bajo custodia policial desde septiembre de 2024, también fue declarado culpable, pero fue condenado a cinco años de prisión tras cooperar con los investigadores y actuar como testigo del Estado.",
+    "cz": "Případ Nejvyšší státní zástupce proti Šejk Hasinové a dalším byl projednáván před Mezinárodním tribunálem pro trestné činy v Bangladéši, který obvinil bývalou premiérku Šejk Hasinovou, bývalého ministra vnitra Asaduzzamana Chána Kamala a bývalého generálního inspektora bangladéšské policie Čaudhuryho Abdulláha Al-Mamúna ze zločinů proti lidskosti v souvislosti s násilným potlačením protestů vládou v červenci a srpnu 2024. Hasina a Kamal, kteří byli souzeni v nepřítomnosti, byli 17. listopadu 2025 odsouzeni k trestu smrti. Mamun, který byl od září 2024 v policejní vazbě, byl také shledán vinným, ale dostal trest odnětí svobody na pět let poté, co spolupracoval s vyšetřovateli a vystupoval jako svědek státu."
   }
 }
