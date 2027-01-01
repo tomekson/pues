@@ -1,9 +1,35 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "Wikipedia: Portál:Aktuality + Portal:Current events (CC BY-SA 4.0)",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1",
   "translator": "MyMemory (Google nedostupný)",
   "stories": [
+    {
+      "es": "En el grupo de pangolines del Zoo de Praga ha muerto una hembra de dos años de un raro pangolín de cola corta llamada Connie.",
+      "cz": "V chovu luskounů v Zoo Praha uhynula dvouletá samička vzácného luskouna krátkoocasého jménem Connie.",
+      "origin": "cz"
+    },
+    {
+      "es": "Una serie de explosiones en una fábrica de explosivos en la localidad serbia de Barič causó la muerte de varias personas e hirió a unas 700 más. Las explosiones causaron daños en la mayor parte de la ciudad y sus habitantes fueron evacuados.",
+      "cz": "Série explozí v továrně na výbušniny v srbském městě Barič zabila několik lidí a zranila přibližně 700 dalších. Výbuchy poškodily většinu města a jeho obyvatelé byli evakuováni.",
+      "origin": "cz"
+    },
+    {
+      "es": "Un fuerte viento ha interrumpido el suministro eléctrico a miles de hogares en Bohemia del Sur y Central. Los bomberos de ambas regiones intervinieron en casos de árboles caídos; los de Bohemia del Sur registraron 50 salidas.",
+      "cz": "Silný vítr přerušil dodávky elektřiny tisícům domácností v jižních a středních Čechách. Hasiči v obou krajích zasahovali u popadaných stromů, jihočeští evidovali 50 výjezdů.",
+      "origin": "cz"
+    },
+    {
+      "es": "El presidente Petr Pavel recibió al primer ministro indio, Narendra Modi, en el Castillo de Praga.",
+      "cz": "Prezident Petr Pavel přijal na Pražském hradě indického premiéra Naréndru Módího.",
+      "origin": "cz"
+    },
+    {
+      "en": "EU-Indonesia trade and investment agreements start applying. Today, 1 January 2027, the EU-Indonesia Comprehensive Economic Partnership Agreement (CEPA) and Investment Protection Agreement (IPA) will start being provisionally applied.",
+      "es": "Comienzan a aplicarse los acuerdos comerciales y de inversión entre la UE e Indonesia. Hoy, 1 de enero de 2027, comenzarán a aplicarse provisionalmente el Acuerdo de Asociación Económica Global (AAE) UE-Indonesia y el Acuerdo de Protección de las Inversiones (API).",
+      "cz": "Obchodní a investiční dohody mezi EU a Indonésií se začínají uplatňovat. Dnes, 1. ledna 2027, se začne prozatímně provádět Dohoda o komplexním hospodářském partnerství mezi EU a Indonésií (CEPA) a Dohoda o ochraně investic (IPA).",
+      "origin": "eu"
+    },
     {
       "en": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation.",
       "es": "La Comisión desembolsa más de 33 000 millones de euros en pagos finales a Italia, Rumanía y Eslovaquia, cerrando así un capítulo histórico en la recuperación y transformación de Europa.",
@@ -17,59 +43,53 @@
       "origin": "eu"
     },
     {
-      "en": "Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union. “Check against delivery” Dear Bulgarians, Twenty years ago, we welcomed Bulgaria back into the European family. On that day in 2007 Bulgaria joined our common...",
-      "es": "Mensaje en vídeo de la presidenta von der Leyen con motivo del 20.º aniversario de la adhesión de Bulgaria a la Unión Europea. «Hacer prevalecer el texto pronunciado» Estimados búlgaros: Hace veinte años, dimos la bienvenida a Bulgaria de nuevo a la familia europea. Ese día de 2007, Bulgaria se unió a nuestra...",
-      "cz": "Videozpráva předsedkyně von der Leyenové k 20. výročí členství Bulharska v Evropské unii. „Rozhodující je přednesené znění“ Milí Bulhaři, před dvaceti lety jsme přivítali Bulharsko zpět do evropské rodiny. V tento den v roce 2007 se Bulharsko připojilo k našemu společnému...",
-      "origin": "eu"
-    },
-    {
-      "en": "The European Union's regulation on deforestation takes effect for large and medium-sized companies, prohibiting trade in specified commodities sourced from land deforested after December 31, 2020.",
-      "es": "El Reglamento de la Unión Europea sobre la deforestación entra en vigor para las empresas grandes y medianas y prohíbe el comercio de determinados productos básicos procedentes de tierras deforestadas después del 31 de diciembre de 2020.",
-      "cz": "Nařízení Evropské unie o odlesňování vstupuje v platnost pro velké a střední podniky a zakazuje obchod s určitými komoditami pocházejícími z půdy odlesněné po 31. prosinci 2020.",
+      "en": "United States president Donald Trump orders an increase from 25% to 35% in tariffs on vehicle and automotive part imports from Canada, including non-U.S. components of goods covered by the United States–Mexico–Canada Agreement.",
+      "es": "El presidente de Estados Unidos, Donald Trump, ordena un aumento del 25 % al 35 % de los aranceles sobre las importaciones de vehículos y piezas de automóviles procedentes de Canadá, incluidos los componentes no estadounidenses de los productos cubiertos por el Tratado entre México, Estados Unidos y Canadá.",
+      "cz": "Prezident Spojených států Donald Trump nařizuje zvýšení cel na dovoz vozidel a automobilových dílů z Kanady z 25 % na 35 %, včetně součástí zboží, na které se vztahuje dohoda mezi Spojenými státy, Mexikem a Kanadou, které nejsou vyrobeny v USA.",
       "origin": "world"
     },
     {
-      "en": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the history of banking in Bangladesh.",
-      "es": "El Banco de Bangladés anuncia la liquidación del Padma Bank después de que aproximadamente el 89 % de sus préstamos entraran en impago, el primer cierre de un banco comercial en la historia de la banca de Bangladés.",
-      "cz": "Banka Bangladesh Bank oznámila likvidaci banky Padma Bank poté, co přibližně 89 % jejích úvěrů bylo v prodlení. Jedná se o první uzavření komerční banky v historii bankovnictví v Bangladéši.",
+      "en": "U.S. president Trump issues a proclamation terminating Rwanda's and South Africa's preferential trade benefits under the African Growth and Opportunity Act, effective January 1, 2027, citing their alleged failure to meet the program's eligibility requirements.",
+      "es": "El presidente de Estados Unidos, Donald Trump, emite una proclamación por la que se ponen fin a los beneficios comerciales preferenciales de Ruanda y Sudáfrica en virtud de la Ley de Crecimiento y Oportunidad de África, con efecto a partir del 1 de enero de 2027, alegando que supuestamente no cumplen los requisitos de elegibilidad del programa.",
+      "cz": "Americký prezident Trump vydal prohlášení o ukončení preferenčních obchodních výhod pro Rwandu a Jihoafrickou republiku v rámci zákona o africkém růstu a příležitostech s účinností od 1. ledna 2027, přičemž jako důvod uvedl jejich údajné nesplnění podmínek způsobilosti pro tento program.",
       "origin": "world"
     },
     {
-      "en": "The Filiz Sultan barge carrying the first of two floating power plants from the Turkish Karpowership energy company arrives in Lake Maracaibo in Zulia, Venezuela, to help ease daily blackouts, including major nationwide events in 2019 and 2024. It will start supplying energy to the Venezuelan national grid in one week.",
-      "es": "La barcaza Filiz Sultan, que transporta la primera de las dos centrales eléctricas flotantes de la empresa energética turca Karpowership, llega al lago de Maracaibo, en Zulia (Venezuela), para ayudar a mitigar los apagones diarios, incluidos los grandes eventos nacionales de 2019 y 2024. Comenzará a suministrar energía a la red nacional venezolana dentro de una semana.",
-      "cz": "Člun Filiz Sultan převážející první ze dvou plovoucích elektráren turecké energetické společnosti Karpowership dorazil na jezero Maracaibo ve venezuelském státě Zulia, aby pomohl zmírnit každodenní výpadky proudu, včetně významných celostátních událostí v letech 2019 a 2024. Za týden začne dodávat energii do venezuelské národní sítě.",
+      "en": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the country.",
+      "es": "El Banco de Bangladés anuncia la liquidación del Padma Bank después de que aproximadamente el 89 % de sus préstamos entraran en impago, el primer cierre de un banco comercial en el país.",
+      "cz": "Banka Bangladéše oznámila likvidaci banky Padma Bank poté, co přibližně 89 % jejích úvěrů bylo v prodlení. Jedná se o první uzavření komerční banky v zemi.",
       "origin": "world"
     },
     {
-      "en": "The Greek government prohibits ministers and deputy ministers from testifying in an appeals trial concerning its alleged use of Predator spyware to monitor dozens of individuals, citing national security concerns. The government denies using the software.",
-      "es": "El Gobierno griego prohíbe a los ministros y viceministros testificar en un juicio de apelación relacionado con su presunto uso del «spyware» Predator para vigilar a decenas de personas, alegando motivos de seguridad nacional. El Gobierno niega haber utilizado el software.",
-      "cz": "Řecká vláda zakazuje ministrům a náměstkům ministrů svědčit v odvolacím řízení týkajícím se údajného používání spywaru Predator ke sledování desítek osob, přičemž se odvolává na obavy o národní bezpečnost. Vláda popírá, že by software používala.",
+      "en": "The exemption of Singaporean citizens from the Malaysia Digital Arrival Card ends, requiring them to fill out an online form before crossing the Malaysia–Singapore border.",
+      "es": "Finaliza la exención de la Tarjeta Digital de Llegada a Malasia para los ciudadanos de Singapur, por lo que deberán rellenar un formulario en línea antes de cruzar la frontera entre Malasia y Singapur.",
+      "cz": "Pro občany Singapuru končí výjimka z povinnosti vyplnit malajskou digitální příjezdovou kartu, což znamená, že před překročením hranice mezi Malajsií a Singapurem budou muset vyplnit online formulář.",
       "origin": "world"
     },
     {
-      "en": "The South Korean intelligence service reports that North Korea obtained an unprecedented US$7 billion in cryptocurrency through cyberattacks against foreign companies in 2026, including the alleged theft of $6 billion from Binance, to circumvent international sanctions.",
-      "es": "El servicio de inteligencia surcoreano informa de que Corea del Norte obtuvo una cifra sin precedentes de 7000 millones de dólares en criptomonedas mediante ciberataques contra empresas extranjeras en 2026, incluido el presunto robo de 6000 millones de dólares a Binance, para eludir las sanciones internacionales.",
-      "cz": "Jihokorejská zpravodajská služba uvádí, že Severní Korea získala v roce 2026 kryptoměny v bezprecedentní hodnotě 7 miliard USD prostřednictvím kybernetických útoků na zahraniční společnosti, včetně údajné krádeže 6 miliard USD z burzy Binance, aby se vyhnula mezinárodním sankcím.",
+      "en": "The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale of cigarettes and tobacco products to anyone born in 2009 or later.",
+      "es": "La Ley del Tabaco y los Vapeadores de 2026 entra en vigor en el Reino Unido, prohibiendo la venta de cigarrillos y productos del tabaco a cualquier persona nacida en 2009 o después.",
+      "cz": "Ve Spojeném království vstupuje v platnost zákon o tabáku a elektronických cigaretách z roku 2026, který zakazuje prodej cigaret a tabákových výrobků všem osobám narozeným v roce 2009 nebo později.",
       "origin": "world"
     },
     {
-      "en": "Did you know that a 19th-century cookbook by Bipradas Mukhopadhyay included two versions of cheesecake, neither containing cheese?",
-      "es": "¿Sabías que un libro de cocina del siglo XIX de Bipradas Mukhopadhyay incluía dos versiones de tarta de queso, ninguna de las cuales contenía queso?",
-      "cz": "Věděli jste, že kuchařka z 19. století od Bipradasa Mukhopadhyaye obsahovala dva recepty na cheesecake, z nichž ani jeden neobsahoval sýr?",
+      "en": "Did you know that the Guaranty Building , once praised for its \"wealth of ornamentation\", later had its lobby compared to the set of a horror movie?",
+      "es": "¿Sabías que el Guaranty Building, que en su momento fue elogiado por su «abundante ornamentación», más tarde vio cómo se comparaba su vestíbulo con el decorado de una película de terror?",
+      "cz": "Věděli jste, že vstupní hala budovy Guaranty Building, která byla kdysi chválena pro své „bohaté zdobení“, byla později přirovnávána k kulisám hororového filmu?",
       "origin": "dyk"
     },
     {
-      "en": "Did you know that Mike Cobb continued to play in the NFL despite his lung being removed?",
-      "es": "¿Sabías que Mike Cobb siguió jugando en la NFL a pesar de que le extirparon un pulmón?",
-      "cz": "Věděli jste, že Mike Cobb pokračoval v hraní v NFL i poté, co mu byla odstraněna plíce?",
+      "en": "Did you know that the Greek Constitution of 1952 included provisions giving women the right to vote and hold office?",
+      "es": "¿Sabías que la Constitución griega de 1952 incluía disposiciones que otorgaban a las mujeres el derecho a votar y a ocupar cargos públicos?",
+      "cz": "Věděli jste, že řecká ústava z roku 1952 obsahovala ustanovení, která ženám udělují právo volit a zastávat úřad?",
       "origin": "dyk"
     }
   ],
   "article": {
-    "topic": "Economy of Bangladesh",
-    "url": "https://en.wikipedia.org/wiki/Economy_of_Bangladesh",
-    "en": "The economy of Bangladesh is a developing, market-oriented economy. In the 2025–26 fiscal year its nominal GDP was estimated at US$501 billion, making it the second-largest economy in South Asia. As of 2026, it ranked 36th in nominal terms and 26th by purchasing power parity. Bangladesh is a member of the World Trade Organization and the South Asian Free Trade Area, and Bangladesh was recognized by Goldman Sachs as a member of the Next Eleven, in 2012.\nEconomic reforms promoting free markets and foreign direct investment began in the late 1970s. Since the 1990s, the ready-made garments industry has become the country's main export sector, accounting for over 80% of total exports.",
-    "es": "La economía de Bangladés es una economía en desarrollo orientada al mercado. En el ejercicio fiscal 2025-26, su PIB nominal se estimó en 501 000 millones de dólares, lo que la convierte en la segunda economía más grande del sur de Asia. En 2026, ocupaba el puesto 36 en términos nominales y el 26 por paridad de poder adquisitivo. Bangladés es miembro de la Organización Mundial del Comercio y de la Zona de Libre Comercio del Sur de Asia, y Goldman Sachs lo reconoció como miembro de los Next Eleven en 2012.\nLas reformas económicas que promovían los mercados libres y la inversión extranjera directa comenzaron a finales de la década de 1970. Desde la década de 1990, la industria de la confección se ha convertido en el principal sector de exportación del país, representando más del 80 % del total de las exportaciones.",
-    "cz": "Hospodářství Bangladéše je rozvíjející se, tržně orientované hospodářství. V fiskálním roce 2025–26 byl její nominální HDP odhadován na 501 miliard USD, což z ní činí druhou největší ekonomiku v jižní Asii. V roce 2026 se umístila na 36. místě v nominálním vyjádření a na 26. místě podle parity kupní síly. Bangladéš je členem Světové obchodní organizace a Jihoasijské zóny volného obchodu a v roce 2012 jej společnost Goldman Sachs uznala jako člena skupiny Next Eleven.\nHospodářské reformy podporující volný trh a přímé zahraniční investice začaly na konci 70. let. Od 90. let 20. století se odvětví konfekčního oděvnictví stalo hlavním vývozním sektorem země, na který připadá více než 80 % celkového vývozu."
+    "topic": "2025–present Canada–United States trade war",
+    "url": "https://en.wikipedia.org/wiki/2025–present_Canada–United_States_trade_war",
+    "en": "On February 1, 2025, a trade war started by the United States against Canada and Mexico began when U.S. president Donald Trump signed orders imposing near-universal tariffs on goods from the two countries entering the United States. The order called for 25 percent tariffs on all imports from Canada except for oil and energy, which would be taxed at 10 percent.\nIn response, then–Canadian prime minister Justin Trudeau said Canada would retaliate with 25 percent tariffs on CA$30 billion (US$20.6 billion) of American goods, which would expand to CA$155 billion (US$106 billion) after three weeks. On February 3, one day before they were set to take effect, both leaders negotiated a one-month delay of the imposition of the tariffs.\nThe U.S.",
+    "es": "El 1 de febrero de 2025 comenzó una guerra comercial iniciada por Estados Unidos contra Canadá y México cuando el presidente estadounidense, Donald Trump, firmó órdenes por las que se imponían aranceles casi universales a los productos procedentes de ambos países que entraban en Estados Unidos. La orden establecía aranceles del 25 % sobre todas las importaciones procedentes de Canadá, excepto el petróleo y la energía, que estarían gravados con un 10 %. En respuesta, el entonces primer ministro canadiense, Justin Trudeau, afirmó que Canadá tomaría represalias con aranceles del 25 % sobre 30 000 millones de dólares canadienses (20 600 millones de dólares estadounidenses) de productos estadounidenses, que se ampliarían a 155 000 millones de dólares canadienses (106 000 millones de dólares estadounidenses) al cabo de tres semanas. El 3 de febrero, un día antes de que entraran en vigor, ambos líderes negociaron un aplazamiento de un mes de la imposición de los aranceles.\nEstados Unidos",
+    "cz": "Dne 1. února 2025 začala obchodní válka, kterou Spojené státy zahájily proti Kanadě a Mexiku, když americký prezident Donald Trump podepsal nařízení o zavedení téměř všeobecných cel na zboží z těchto dvou zemí dovážené do Spojených států. Nařízení stanovilo 25procentní cla na veškerý dovoz z Kanady s výjimkou ropy a energie, které měly být zdaněny sazbou 10 procent. V reakci na to tehdejší kanadský premiér Justin Trudeau prohlásil, že Kanada odpoví uvalením 25procentních cel na americké zboží v hodnotě 30 miliard kanadských dolarů (20,6 miliardy amerických dolarů), což se po třech týdnech rozšíří na 155 miliard kanadských dolarů (106 miliard amerických dolarů). Dne 3. února, jeden den před plánovaným vstupem cel v platnost, se oba lídři dohodli na jednoměsíčním odkladu uvalení cel.\nUSA"
   }
 }
