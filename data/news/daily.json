@@ -1,9 +1,19 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "source": "Wikipedia: Portál:Aktuality + Portal:Current events (CC BY-SA 4.0)",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2",
   "translator": "MyMemory (Google nedostupný)",
   "stories": [
+    {
+      "es": "Lituania ha asumido la Presidencia del Consejo de la UE durante seis meses, relevando a Irlanda.",
+      "cz": "Litva převzala od Irska na půl roku předsednictví Rady EU.",
+      "origin": "cz"
+    },
+    {
+      "es": "En Chequia, tras varios años de pausa, se ha reanudado el registro electrónico de ventas, que ahora también se aplica a los empresarios y vendedores más pequeños en los mercados.",
+      "cz": "V Česku se po několikaleté přestávce obnovila elektronická evidence tržeb, která se nově vztahuje také na nejmenší podnikatele a prodejce na trzích.",
+      "origin": "cz"
+    },
     {
       "es": "En el grupo de pangolines del Zoo de Praga ha muerto una hembra de dos años de un raro pangolín de cola corta llamada Connie.",
       "cz": "V chovu luskounů v Zoo Praha uhynula dvouletá samička vzácného luskouna krátkoocasého jménem Connie.",
@@ -12,16 +22,6 @@
     {
       "es": "Una serie de explosiones en una fábrica de explosivos en la localidad serbia de Barič causó la muerte de varias personas e hirió a unas 700 más. Las explosiones causaron daños en la mayor parte de la ciudad y sus habitantes fueron evacuados.",
       "cz": "Série explozí v továrně na výbušniny v srbském městě Barič zabila několik lidí a zranila přibližně 700 dalších. Výbuchy poškodily většinu města a jeho obyvatelé byli evakuováni.",
-      "origin": "cz"
-    },
-    {
-      "es": "Un fuerte viento ha interrumpido el suministro eléctrico a miles de hogares en Bohemia del Sur y Central. Los bomberos de ambas regiones intervinieron en casos de árboles caídos; los de Bohemia del Sur registraron 50 salidas.",
-      "cz": "Silný vítr přerušil dodávky elektřiny tisícům domácností v jižních a středních Čechách. Hasiči v obou krajích zasahovali u popadaných stromů, jihočeští evidovali 50 výjezdů.",
-      "origin": "cz"
-    },
-    {
-      "es": "El presidente Petr Pavel recibió al primer ministro indio, Narendra Modi, en el Castillo de Praga.",
-      "cz": "Prezident Petr Pavel přijal na Pražském hradě indického premiéra Naréndru Módího.",
       "origin": "cz"
     },
     {
@@ -38,26 +38,14 @@
     },
     {
       "en": "Commission marks 20 years of EU membership for Bulgaria and Romania. On 1 January 2027 the European Union will celebrate the 20th anniversary of Bulgaria's and Romania's EU membership.",
-      "es": "La Comisión celebra los 20 años de adhesión de Bulgaria y Rumanía a la UE. El 1 de enero de 2027, la Unión Europea celebrará el 20.º aniversario de la adhesión de Bulgaria y Rumanía a la UE.",
+      "es": "La Comisión celebra el 20.º aniversario de la adhesión de Bulgaria y Rumanía a la UE. El 1 de enero de 2027, la Unión Europea celebrará el 20.º aniversario de la adhesión de Bulgaria y Rumanía a la UE.",
       "cz": "Komise si připomíná 20 let členství Bulharska a Rumunska v EU. Dne 1. ledna 2027 oslaví Evropská unie 20. výročí členství Bulharska a Rumunska v EU.",
       "origin": "eu"
     },
     {
-      "en": "United States president Donald Trump orders an increase from 25% to 35% in tariffs on vehicle and automotive part imports from Canada, including non-U.S. components of goods covered by the United States–Mexico–Canada Agreement.",
-      "es": "El presidente de Estados Unidos, Donald Trump, ordena un aumento del 25 % al 35 % de los aranceles sobre las importaciones de vehículos y piezas de automóviles procedentes de Canadá, incluidos los componentes no estadounidenses de los productos cubiertos por el Tratado entre México, Estados Unidos y Canadá.",
-      "cz": "Prezident Spojených států Donald Trump nařizuje zvýšení cel na dovoz vozidel a automobilových dílů z Kanady z 25 % na 35 %, včetně součástí zboží, na které se vztahuje dohoda mezi Spojenými státy, Mexikem a Kanadou, které nejsou vyrobeny v USA.",
-      "origin": "world"
-    },
-    {
-      "en": "U.S. president Trump issues a proclamation terminating Rwanda's and South Africa's preferential trade benefits under the African Growth and Opportunity Act, effective January 1, 2027, citing their alleged failure to meet the program's eligibility requirements.",
-      "es": "El presidente de Estados Unidos, Donald Trump, emite una proclamación por la que se ponen fin a los beneficios comerciales preferenciales de Ruanda y Sudáfrica en virtud de la Ley de Crecimiento y Oportunidad de África, con efecto a partir del 1 de enero de 2027, alegando que supuestamente no cumplen los requisitos de elegibilidad del programa.",
-      "cz": "Americký prezident Trump vydal prohlášení o ukončení preferenčních obchodních výhod pro Rwandu a Jihoafrickou republiku v rámci zákona o africkém růstu a příležitostech s účinností od 1. ledna 2027, přičemž jako důvod uvedl jejich údajné nesplnění podmínek způsobilosti pro tento program.",
-      "origin": "world"
-    },
-    {
-      "en": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the country.",
-      "es": "El Banco de Bangladés anuncia la liquidación del Padma Bank después de que aproximadamente el 89 % de sus préstamos entraran en impago, el primer cierre de un banco comercial en el país.",
-      "cz": "Banka Bangladéše oznámila likvidaci banky Padma Bank poté, co přibližně 89 % jejích úvěrů bylo v prodlení. Jedná se o první uzavření komerční banky v zemi.",
+      "en": "An intermediate people's court in Guangzhou, China, declares Hengda Real Estate Group, Evergrande Group's principal property development subsidiary, bankrupt after determining that the company cannot repay its debts and lacks sufficient assets to cover its liabilities.",
+      "es": "Un tribunal popular intermedio de Cantón, China, declara en quiebra a Hengda Real Estate Group, la principal filial promotora inmobiliaria de Evergrande Group, tras determinar que la empresa no puede pagar sus deudas y carece de activos suficientes para cubrir sus pasivos.",
+      "cz": "Střední lidový soud v čínském Kantonu prohlásil společnost Hengda Real Estate Group, hlavní dceřinou společnost skupiny Evergrande Group zabývající se developerskou činností, za bankrotující poté, co zjistil, že společnost není schopna splatit své dluhy a nemá dostatečný majetek na pokrytí svých závazků.",
       "origin": "world"
     },
     {
@@ -67,29 +55,35 @@
       "origin": "world"
     },
     {
+      "en": "Public Domain Day occurs in international copyright law. Works newly entering the public domain include the 1931 American films Frankenstein and Dracula, the first named appearance of the Disney character Pluto, and the first appearance of the French children's book character Babar the Elephant.",
+      "es": "El Día del Dominio Público se celebra en el marco de la legislación internacional sobre derechos de autor. Entre las obras que acaban de pasar a ser de dominio público se encuentran las películas estadounidenses de 1931 «Frankenstein» y «Drácula», la primera aparición con nombre del personaje de Disney Pluto y la primera aparición del personaje de los libros infantiles franceses Babar, el elefantito.",
+      "cz": "Den volných děl je součástí mezinárodního autorského práva. Mezi díla, která se nově stávají součástí veřejné domény, patří americké filmy Frankenstein a Drákula z roku 1931, první jmenovité zobrazení postavy Pluta z produkce studia Disney a první zobrazení postavy z francouzské dětské knihy Slona Babara.",
+      "origin": "world"
+    },
+    {
       "en": "The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale of cigarettes and tobacco products to anyone born in 2009 or later.",
       "es": "La Ley del Tabaco y los Vapeadores de 2026 entra en vigor en el Reino Unido, prohibiendo la venta de cigarrillos y productos del tabaco a cualquier persona nacida en 2009 o después.",
       "cz": "Ve Spojeném království vstupuje v platnost zákon o tabáku a elektronických cigaretách z roku 2026, který zakazuje prodej cigaret a tabákových výrobků všem osobám narozeným v roce 2009 nebo později.",
       "origin": "world"
     },
     {
-      "en": "Did you know that the Guaranty Building , once praised for its \"wealth of ornamentation\", later had its lobby compared to the set of a horror movie?",
-      "es": "¿Sabías que el Guaranty Building, que en su momento fue elogiado por su «abundante ornamentación», más tarde vio cómo se comparaba su vestíbulo con el decorado de una película de terror?",
-      "cz": "Věděli jste, že vstupní hala budovy Guaranty Building, která byla kdysi chválena pro své „bohaté zdobení“, byla později přirovnávána k kulisám hororového filmu?",
+      "en": "Did you know that a sanctuary in the Ligurian Sea has one of the highest densities of whales and dolphins in the Mediterranean?",
+      "es": "¿Sabías que un santuario del mar de Liguria tiene una de las mayores densidades de ballenas y delfines del Mediterráneo?",
+      "cz": "Věděli jste, že v rezervaci v Ligurském moři žije jedna z největších populací velryb a delfínů ve Středomoří?",
       "origin": "dyk"
     },
     {
-      "en": "Did you know that the Greek Constitution of 1952 included provisions giving women the right to vote and hold office?",
-      "es": "¿Sabías que la Constitución griega de 1952 incluía disposiciones que otorgaban a las mujeres el derecho a votar y a ocupar cargos públicos?",
-      "cz": "Věděli jste, že řecká ústava z roku 1952 obsahovala ustanovení, která ženám udělují právo volit a zastávat úřad?",
+      "en": "Did you know that Bế Văn Đàn used his body to support a comrade's machine gun and instructed him to \"fire at will\"?",
+      "es": "¿Sabías que Bế Văn Đàn usó su cuerpo para sujetar la ametralladora de un compañero y le ordenó que «disparara a voluntad»?",
+      "cz": "Věděli jste, že Bế Văn Đàn použil své tělo jako oporu pro kulomet svého spolubojovníka a nařídil mu, aby „střílel podle libosti“?",
       "origin": "dyk"
     }
   ],
   "article": {
-    "topic": "2025–present Canada–United States trade war",
-    "url": "https://en.wikipedia.org/wiki/2025–present_Canada–United_States_trade_war",
-    "en": "On February 1, 2025, a trade war started by the United States against Canada and Mexico began when U.S. president Donald Trump signed orders imposing near-universal tariffs on goods from the two countries entering the United States. The order called for 25 percent tariffs on all imports from Canada except for oil and energy, which would be taxed at 10 percent.\nIn response, then–Canadian prime minister Justin Trudeau said Canada would retaliate with 25 percent tariffs on CA$30 billion (US$20.6 billion) of American goods, which would expand to CA$155 billion (US$106 billion) after three weeks. On February 3, one day before they were set to take effect, both leaders negotiated a one-month delay of the imposition of the tariffs.\nThe U.S.",
-    "es": "El 1 de febrero de 2025 comenzó una guerra comercial iniciada por Estados Unidos contra Canadá y México cuando el presidente estadounidense, Donald Trump, firmó órdenes por las que se imponían aranceles casi universales a los productos procedentes de ambos países que entraban en Estados Unidos. La orden establecía aranceles del 25 % sobre todas las importaciones procedentes de Canadá, excepto el petróleo y la energía, que estarían gravados con un 10 %. En respuesta, el entonces primer ministro canadiense, Justin Trudeau, afirmó que Canadá tomaría represalias con aranceles del 25 % sobre 30 000 millones de dólares canadienses (20 600 millones de dólares estadounidenses) de productos estadounidenses, que se ampliarían a 155 000 millones de dólares canadienses (106 000 millones de dólares estadounidenses) al cabo de tres semanas. El 3 de febrero, un día antes de que entraran en vigor, ambos líderes negociaron un aplazamiento de un mes de la imposición de los aranceles.\nEstados Unidos",
-    "cz": "Dne 1. února 2025 začala obchodní válka, kterou Spojené státy zahájily proti Kanadě a Mexiku, když americký prezident Donald Trump podepsal nařízení o zavedení téměř všeobecných cel na zboží z těchto dvou zemí dovážené do Spojených států. Nařízení stanovilo 25procentní cla na veškerý dovoz z Kanady s výjimkou ropy a energie, které měly být zdaněny sazbou 10 procent. V reakci na to tehdejší kanadský premiér Justin Trudeau prohlásil, že Kanada odpoví uvalením 25procentních cel na americké zboží v hodnotě 30 miliard kanadských dolarů (20,6 miliardy amerických dolarů), což se po třech týdnech rozšíří na 155 miliard kanadských dolarů (106 miliard amerických dolarů). Dne 3. února, jeden den před plánovaným vstupem cel v platnost, se oba lídři dohodli na jednoměsíčním odkladu uvalení cel.\nUSA"
+    "topic": "Collapse of Evergrande Group",
+    "url": "https://en.wikipedia.org/wiki/Collapse_of_Evergrande_Group",
+    "en": "Chinese real estate developer Evergrande Group entered into crisis in August 2020 with the introduction of the three red lines policy by Xi Jinping, the general secretary of the Chinese Communist Party, which restricted financial institutions from providing new financing to real estate companies with high debt and high turnover. Evergrande was unable to obtain sufficient funds from financial institutions to repay its debts due to the simultaneous violation of the three red lines. In the same month, Evergrande failed to list in the stock market of mainland China through a reverse takeover of Shenzhen Real Estate.",
+    "es": "La promotora inmobiliaria china Evergrande Group entró en crisis en agosto de 2020 con la introducción de la política de las tres líneas rojas por parte de Xi Jinping, secretario general del Partido Comunista Chino, que prohibía a las entidades financieras conceder nueva financiación a las empresas inmobiliarias con un elevado endeudamiento y una elevada rotación. Evergrande no pudo obtener fondos suficientes de las instituciones financieras para pagar sus deudas debido al incumplimiento simultáneo de las tres líneas rojas. Ese mismo mes, Evergrande no consiguió cotizar en el mercado bursátil de China continental mediante una adquisición inversa de Shenzhen Real Estate.",
+    "cz": "Čínský realitní developer Evergrande Group se dostal do krize v srpnu 2020 po zavedení politiky tří červených čar generálním tajemníkem Komunistické strany Číny Si Ťin-pchingem, která finančním institucím zakázala poskytovat nové financování realitním společnostem s vysokým zadlužením a vysokým obratem. Společnost Evergrande nebyla schopna získat od finančních institucí dostatečné finanční prostředky na splacení svých dluhů kvůli současnému porušení tří červených linií. Ve stejném měsíci se společnosti Evergrande nepodařilo vstoupit na akciový trh pevninské Číny prostřednictvím zpětného převzetí společnosti Shenzhen Real Estate."
   }
 }
